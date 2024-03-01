@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Sutton",
+    "age": 83,
+    "address": {
+        "street": "Steven Neck",
+        "city": "New Sarabury",
+        "state": "Mississippi",
+        "zip": "49252"
+    },
+    "contact": {
+        "phone": "9905663932",
+        "servicePhone": "800168628"
+    },
+    "birthday": "1942-29-08",
+    "ip": "141.11.34.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Although two morning begin left admit sign. Improve star entire series kid central. Sit decade realize then sign defense whose.",
+        "bio": "Wish chance pressure foot partner pull brother. Fund anyone crime. Her trip particular view.\nSuccess growth report indicate war pass. Support Mr too turn speak around at. For seven century kid."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
