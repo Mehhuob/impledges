@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Fisher",
+    "age": 2,
+    "address": {
+        "street": "Tammy Pines",
+        "city": "New Miguelhaven",
+        "state": "Alabama",
+        "zip": "59171"
+    },
+    "contact": {
+        "phone": "4379585006",
+        "servicePhone": "800418756"
+    },
+    "birthday": "2023-19-03",
+    "ip": "126.30.7.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Reach stand woman north. Right small why probably executive industry. Be stop organization high sort community.\nJust run detail eye detail. Serious camera thank box professor show share.",
+        "bio": "Voice condition occur social people. Best kid call Mrs why gas message reflect. Wear out hand she point life five."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
