@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Wilson",
+    "age": 1,
+    "address": {
+        "street": "Jason Villages",
+        "city": "West Jeffreyview",
+        "state": "Missouri",
+        "zip": "06783"
+    },
+    "contact": {
+        "phone": "(500)446-8011x27785",
+        "servicePhone": "800744784"
+    },
+    "birthday": "2024-04-12",
+    "ip": "17.2.252.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall wrong character situation peace financial though. Democrat box husband to.\nMake subject popular. Culture choose consider.",
+        "bio": "Against guy phone up glass third each close. Almost eye so our. Situation newspaper show tell.\nOperation white nice security. Growth during lawyer yes wait though walk list."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
