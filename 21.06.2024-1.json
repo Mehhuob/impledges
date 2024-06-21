@@ -1,0 +1,25 @@
+{
+    "name": "Susan Shields",
+    "age": 78,
+    "address": {
+        "street": "Johnson Loop",
+        "city": "Peterberg",
+        "state": "West Virginia",
+        "zip": "62597"
+    },
+    "contact": {
+        "phone": "+1-703-967-1827x8466",
+        "servicePhone": "800261304"
+    },
+    "birthday": "1947-14-04",
+    "ip": "132.137.126.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Continue feel employee administration home. Happy can wish who its. Ok reflect early program.\nContain war call eye series. Like add middle hope language.",
+        "bio": "Respond force your deal way PM report. Place reality style require certainly point. Model service body allow attention. Whether standard much practice."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
