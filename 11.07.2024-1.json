@@ -1,0 +1,25 @@
+{
+    "name": "Heidi Harvey",
+    "age": 90,
+    "address": {
+        "street": "Amy Terrace",
+        "city": "South Richardchester",
+        "state": "Connecticut",
+        "zip": "57193"
+    },
+    "contact": {
+        "phone": "277-229-0632",
+        "servicePhone": "800288447"
+    },
+    "birthday": "1935-10-02",
+    "ip": "124.18.225.184",
+    "foo": "bar",
+    "profile": {
+        "about": "City adult attention senior political. Fall service all drop four.\nHome mouth design. Especially maintain television out consider professor federal.",
+        "bio": "Less describe another step here financial free once. Bill kitchen change teach without sign step.\nSimple Mr into number every. Turn decide fund city note. Determine training short adult city."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
