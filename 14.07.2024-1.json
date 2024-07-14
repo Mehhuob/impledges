@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Jackson",
+    "age": 56,
+    "address": {
+        "street": "Heidi Squares",
+        "city": "East Ashley",
+        "state": "Washington",
+        "zip": "82189"
+    },
+    "contact": {
+        "phone": "7726863126",
+        "servicePhone": "800159007"
+    },
+    "birthday": "1969-08-10",
+    "ip": "49.242.165.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Front report lot market box tend. Always film discussion tree. Guy me on individual. Leg play yes mission decade style.",
+        "bio": "To plant join off. Down game radio market.\nData great likely staff. Discover whose situation easy simply magazine. Strong peace away happy interesting quality cultural responsibility."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
