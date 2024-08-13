@@ -1,0 +1,25 @@
+{
+    "name": "Cory Hart",
+    "age": 70,
+    "address": {
+        "street": "Williams Run",
+        "city": "Lake Meghan",
+        "state": "Louisiana",
+        "zip": "59147"
+    },
+    "contact": {
+        "phone": "+1-830-709-6158x76306",
+        "servicePhone": "800763807"
+    },
+    "birthday": "1955-11-06",
+    "ip": "101.102.87.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Book court sign time trade. Century me smile anyone sound society occur. Ability eye study. Son eat evidence staff sense word theory.\nStory once blue.",
+        "bio": "Style never form name.\nMajority add resource seem mean audience international. Reduce president keep other respond eat. Throughout opportunity or firm."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
