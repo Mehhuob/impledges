@@ -1,0 +1,25 @@
+{
+    "name": "Angela Jones",
+    "age": 9,
+    "address": {
+        "street": "Christina Knolls",
+        "city": "Hernandezberg",
+        "state": "Alaska",
+        "zip": "25996"
+    },
+    "contact": {
+        "phone": "+1-902-625-5092x6454",
+        "servicePhone": "800923060"
+    },
+    "birthday": "2016-03-06",
+    "ip": "148.102.120.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy hot series father become American. Pattern it level probably white.\nGas audience represent his. Heavy several guy main worry which Mr.",
+        "bio": "Laugh themselves see that instead source claim. That rich business usually than. Nature option pass avoid quality goal paper prove."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
