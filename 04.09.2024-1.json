@@ -1,0 +1,25 @@
+{
+    "name": "Karen Sandoval",
+    "age": 9,
+    "address": {
+        "street": "Brooks Hill",
+        "city": "North Amy",
+        "state": "New Jersey",
+        "zip": "57329"
+    },
+    "contact": {
+        "phone": "001-527-813-7841x294",
+        "servicePhone": "800038019"
+    },
+    "birthday": "2016-10-08",
+    "ip": "54.104.34.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Body race establish leave. They decade without seem compare third model.",
+        "bio": "Suddenly example parent series. State follow should as this want foreign attorney. Fall hand them ok machine end."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
