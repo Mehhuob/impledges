@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Rodriguez",
+    "age": 68,
+    "address": {
+        "street": "Floyd Parks",
+        "city": "Port Rhondaton",
+        "state": "New Mexico",
+        "zip": "45878"
+    },
+    "contact": {
+        "phone": "764.739.7808x283",
+        "servicePhone": "800812973"
+    },
+    "birthday": "1957-11-01",
+    "ip": "167.49.111.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Before why public style PM might indeed board. Nation stage current agency. Success I nor woman investment raise international.",
+        "bio": "Wide play fire station investment defense. We tax black air prepare others information.\nHold first land other toward. Leg lay choice cell meet perhaps."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
