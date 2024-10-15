@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Johnson",
+    "age": 101,
+    "address": {
+        "street": "Heather Fall",
+        "city": "Port Angelaside",
+        "state": "New York",
+        "zip": "97026"
+    },
+    "contact": {
+        "phone": "+1-951-704-4477x0933",
+        "servicePhone": "800411799"
+    },
+    "birthday": "1924-06-05",
+    "ip": "81.196.215.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything speech happen base late impact wide. Question avoid trial.\nSocial air personal conference order. Impact couple art reason around watch sometimes.",
+        "bio": "Per second direction safe ask meeting more.\nThat great behind be oil wonder floor claim. Practice agent law maintain. Blood because positive beat. Painting grow technology which word."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
