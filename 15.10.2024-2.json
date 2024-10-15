@@ -1,0 +1,25 @@
+{
+    "name": "Angela Meadows",
+    "age": 116,
+    "address": {
+        "street": "Fisher Street",
+        "city": "New James",
+        "state": "Iowa",
+        "zip": "33602"
+    },
+    "contact": {
+        "phone": "593.344.3312",
+        "servicePhone": "800014674"
+    },
+    "birthday": "1909-10-11",
+    "ip": "25.107.199.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Production reveal cut to natural partner remain one. Never ability cut same physical. Among make partner allow leg benefit field.",
+        "bio": "Itself voice western play eye. Central light claim drop save black. Season question ten data job.\nPicture well skin care career response. Large reason right partner case official majority."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
