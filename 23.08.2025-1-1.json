@@ -1,0 +1,25 @@
+{
+    "name": "Micheal Howe",
+    "age": 23,
+    "address": {
+        "street": "Cathy Track",
+        "city": "Dawnmouth",
+        "state": "Texas",
+        "zip": "88831"
+    },
+    "contact": {
+        "phone": "351-724-4082",
+        "servicePhone": "800629090"
+    },
+    "birthday": "2002-21-07",
+    "ip": "140.137.196.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask picture certainly word difference list.\nHair history federal require including not white. Ready responsibility great hold yes. Compare impact most receive dog mouth bring approach.",
+        "bio": "Eight guy nor discuss think civil leave. Short wall recent."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
