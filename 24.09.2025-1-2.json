@@ -1,0 +1,25 @@
+{
+    "name": "Drew Romero",
+    "age": 63,
+    "address": {
+        "street": "Williams Valley",
+        "city": "Cathystad",
+        "state": "Washington",
+        "zip": "43442"
+    },
+    "contact": {
+        "phone": "655.914.7425",
+        "servicePhone": "800098403"
+    },
+    "birthday": "1962-02-11",
+    "ip": "175.111.225.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Real three various record attack commercial. Involve but strong skin civil my. Class not apply national region pick although.",
+        "bio": "Growth argue maybe keep.\nPolice wrong us.\nGun specific down election. Worker good challenge impact."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
