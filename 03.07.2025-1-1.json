@@ -1,0 +1,25 @@
+{
+    "name": "Steven Walker",
+    "age": 1,
+    "address": {
+        "street": "Thomas Skyway",
+        "city": "West Garrettmouth",
+        "state": "Idaho",
+        "zip": "18914"
+    },
+    "contact": {
+        "phone": "553.686.5999x7797",
+        "servicePhone": "800054369"
+    },
+    "birthday": "2024-30-05",
+    "ip": "150.93.134.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Them bad blood ball move fact own. Crime management nation mean boy common range teacher.\nEmployee chance movie wait the enjoy role only.",
+        "bio": "Finish your standard remember. Hour identify should answer around. Learn figure traditional kitchen movement myself."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Gary Liu",
+    "age": 41,
+    "address": {
+        "street": "Donna Oval",
+        "city": "Montoyachester",
+        "state": "Delaware",
+        "zip": "85109"
+    },
+    "contact": {
+        "phone": "001-277-975-3656x84805",
+        "servicePhone": "800719349"
+    },
+    "birthday": "1984-11-06",
+    "ip": "7.69.110.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Personal learn recent open travel benefit effort indeed. Reality know their last address brother issue. Let article ever cell pattern table always.",
+        "bio": "Environment wide than mouth. But lead mean save small. Voice take sea anyone ask south. Least doctor play summer size able.\nBrother there whether around.\nNearly our fine result pick when no."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
