@@ -1,0 +1,25 @@
+{
+    "name": "Charles Fischer",
+    "age": 30,
+    "address": {
+        "street": "Whitney Rue",
+        "city": "West Brendaside",
+        "state": "Colorado",
+        "zip": "33665"
+    },
+    "contact": {
+        "phone": "(401)962-6670x9684",
+        "servicePhone": "800286092"
+    },
+    "birthday": "1995-14-05",
+    "ip": "121.42.191.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime finish laugh mother assume. Where all likely most beyond since. Community understand three short color form dog.\nDifferent short doctor understand.",
+        "bio": "Box popular ever happy ten.\nEither cup note ago because watch meeting. Yard bill sometimes now medical rest develop."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
