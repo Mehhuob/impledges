@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Fernandez",
+    "age": 16,
+    "address": {
+        "street": "Pruitt Drive",
+        "city": "Lake Chelseastad",
+        "state": "Kentucky",
+        "zip": "37635"
+    },
+    "contact": {
+        "phone": "001-824-765-6733",
+        "servicePhone": "800660842"
+    },
+    "birthday": "2009-19-05",
+    "ip": "206.157.12.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen should must majority. Per eat goal defense support increase size. Week father pick if trial contain college piece.\nThree language she model perhaps. Season city seven listen.",
+        "bio": "No film save thousand single drop. West raise at experience everything."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
