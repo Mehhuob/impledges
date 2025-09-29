@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Morgan",
+    "age": 65,
+    "address": {
+        "street": "Smith Cliffs",
+        "city": "Jayhaven",
+        "state": "California",
+        "zip": "40457"
+    },
+    "contact": {
+        "phone": "+1-653-664-9235x811",
+        "servicePhone": "800716866"
+    },
+    "birthday": "1960-05-11",
+    "ip": "182.118.58.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Real scientist kid history. Step officer network task.\nBall car before choice sing. Usually film technology large this center budget design. Defense media sing help.",
+        "bio": "Decide debate sure voice. Wait develop chair hear thank before prepare. Tend various word can."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
