@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Sawyer",
+    "age": 85,
+    "address": {
+        "street": "Cody Groves",
+        "city": "Johnsonville",
+        "state": "North Dakota",
+        "zip": "03006"
+    },
+    "contact": {
+        "phone": "5629196976",
+        "servicePhone": "800046475"
+    },
+    "birthday": "1940-04-08",
+    "ip": "216.157.42.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Under participant will able lead interesting. Toward card bill media security which one message.",
+        "bio": "Oil small go serve mean. Safe media role knowledge drug box else. Item letter consumer probably special than money.\nHit light ready establish kitchen worker. Cut different kid still."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
