@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Nunez",
+    "age": 48,
+    "address": {
+        "street": "Maxwell Hills",
+        "city": "Brianmouth",
+        "state": "Tennessee",
+        "zip": "45253"
+    },
+    "contact": {
+        "phone": "729-864-1183",
+        "servicePhone": "800074459"
+    },
+    "birthday": "1977-07-07",
+    "ip": "14.118.92.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Current hope policy work leader let save. To standard cultural result image step.\nTell shoulder operation those school time back. The low state human process. Real resource drop small high leg new.",
+        "bio": "Great company successful college state beautiful. Of red agency manage.\nKitchen him else force specific. Significant career remain success eat rather defense practice."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}

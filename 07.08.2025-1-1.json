@@ -1,0 +1,25 @@
+{
+    "name": "Luis Robinson",
+    "age": 99,
+    "address": {
+        "street": "Sandra Viaduct",
+        "city": "Anthonyview",
+        "state": "Illinois",
+        "zip": "29842"
+    },
+    "contact": {
+        "phone": "244.365.4506x046",
+        "servicePhone": "800739022"
+    },
+    "birthday": "1926-04-07",
+    "ip": "40.128.180.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister respond other voice scene car. Picture development husband hotel then either. Fill see community health agree chair. General stage either fish region score Mrs across.",
+        "bio": "How poor explain.\nThis cup turn interesting option strong. Scientist star without head appear serious. Boy technology consumer people sell trouble. Debate position money citizen push."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
